@@ -40,6 +40,12 @@
   .hero h1{font-size:clamp(40px,6vw,60px);font-weight:900;max-width:800px;margin:0 auto}
   .hero h1 em{font-style:normal;color:var(--pink)}
   .hero .lede{font-size:19px;color:var(--muted);max-width:600px;margin:16px auto 0}
+  .stage{position:relative;width:min(460px,92vw);margin:24px auto 4px;border-radius:26px;overflow:hidden;box-shadow:0 24px 50px rgba(43,10,56,.18)}
+  .stage-cup{width:100%;display:block}
+  .stage .pour{position:absolute;top:-14%;border-radius:50%;box-shadow:0 8px 18px rgba(43,10,56,.25);opacity:0;animation:pourFall 3.4s linear infinite}
+  @keyframes pourFall{0%{top:-14%;transform:rotate(0deg);opacity:0}12%{opacity:1}84%{opacity:1}100%{top:23.5%;transform:rotate(150deg);opacity:0}}
+  .stage-price{font-weight:900;color:var(--purple);font-size:20px;margin-top:16px}
+  @media (prefers-reduced-motion: reduce){.stage .pour{display:none}}
   .marquee{background:var(--pink);color:#fff;overflow:hidden;padding:13px 0}
   .marquee-track{display:flex;width:max-content;animation:mq 28s linear infinite}
   .marquee-group{display:flex;align-items:center}
@@ -147,6 +153,15 @@
   <div class="wrap">
     <p class="kicker">Gourmet Mini Cookies</p>
     <h1>Fook, that's a <em>good</em> cookie.</h1>
+    <div class="stage">
+      <img class="stage-cup" src="hero-cup.jpg" alt="A Fookies cup overflowing with mini chocolate chip cookies">
+      <img class="pour" style="left:41%;width:12%;animation-delay:0s" src="pour1.jpg" alt="" aria-hidden="true">
+      <img class="pour" style="left:52%;width:10.5%;animation-delay:.8s;animation-duration:3.1s" src="pour2.jpg" alt="" aria-hidden="true">
+      <img class="pour" style="left:46.5%;width:13%;animation-delay:1.6s;animation-duration:3.7s" src="pour3.jpg" alt="" aria-hidden="true">
+      <img class="pour" style="left:57%;width:11%;animation-delay:2.3s;animation-duration:3.3s" src="pour4.jpg" alt="" aria-hidden="true">
+      <img class="pour" style="left:36.5%;width:10%;animation-delay:2.9s;animation-duration:3.6s" src="pour2.jpg" alt="" aria-hidden="true">
+    </div>
+    <p class="stage-price">$10 a cup &nbsp;·&nbsp; Buy 3, Get 1 Free</p>
     <p class="lede">Gourmet two-bite minis, baked fresh and scooped by the cup. Four flavors, all natural, gone in two bites.</p>
   </div>
 </section>
