@@ -26,7 +26,7 @@
   .bar{background:var(--purple);color:#fff;text-align:center;font-weight:800;font-size:14.5px;padding:10px 16px}
   .bar b{color:var(--gold)}
   header{position:sticky;top:0;z-index:50;background:#F385BD;border-bottom:1px solid var(--line)}
-  .header-in{display:flex;flex-direction:column;align-items:center;padding:18px 0 14px;gap:12px;transition:padding .25s ease}
+  .header-in{display:flex;flex-direction:column;align-items:center;padding:18px 0 14px;gap:12px;position:relative}
   .logo-img{height:104px;width:auto;transition:height .25s ease}
   footer .logo-img{height:88px}
   .header-cta{display:flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:center}
@@ -34,11 +34,6 @@
   .tab:hover{border-color:var(--pink)}
   .tab.active{background:var(--pink);border-color:var(--pink);color:#fff}
   .header-cta .btn{padding:11px 22px;font-size:14.5px}
-  header.scrolled .header-in{flex-direction:row;justify-content:space-between;padding:8px 0;gap:10px}
-  header.scrolled .logo-img{height:52px}
-  header.scrolled .header-cta{justify-content:flex-end;gap:8px}
-  header.scrolled .tab{padding:7px 14px}
-  header.scrolled .header-cta .btn{padding:9px 18px}
   @media (prefers-reduced-motion: reduce){.header-in,.logo-img,.tab{transition:none}}
   section{padding:76px 0}
   .page-hero{padding:52px 0 10px;text-align:center}
@@ -135,6 +130,15 @@
   .float-order{position:fixed;left:50%;bottom:22px;transform:translate(-50%,90px) scale(.85);opacity:0;pointer-events:none;z-index:250;font-size:18px;padding:16px 42px;box-shadow:0 18px 38px rgba(43,10,56,.35);transition:transform .45s cubic-bezier(.2,1.6,.4,1),opacity .3s ease}
   .float-order.show{transform:translate(-50%,0) scale(1);opacity:1;pointer-events:auto}
   @media(prefers-reduced-motion:reduce){.float-order{transition:opacity .2s ease}}
+  .burger{position:absolute;right:2px;top:50%;transform:translateY(-50%);background:#fff;border:2px solid var(--line);border-radius:14px;cursor:pointer;padding:11px 10px;display:flex;flex-direction:column;gap:5px;z-index:5}
+  .burger span{display:block;width:25px;height:3.5px;border-radius:99px;background:var(--purple);transition:transform .25s ease,opacity .2s ease}
+  .burger.open span:nth-child(1){transform:translateY(8.5px) rotate(45deg)}
+  .burger.open span:nth-child(2){opacity:0}
+  .burger.open span:nth-child(3){transform:translateY(-8.5px) rotate(-45deg)}
+  .menu{display:none;background:#fff;border-top:1px solid var(--line);padding:12px 20px 18px;flex-direction:column;gap:8px}
+  .menu.open{display:flex}
+  .menu .tab{text-align:center;font-size:16px;padding:13px 20px}
+  .menu .btn{text-align:center;margin-top:4px}
   .rain-cookie{position:fixed;top:-100px;border-radius:50%;pointer-events:none;z-index:300;box-shadow:0 10px 24px rgba(43,10,56,.25);animation:cookieFall linear forwards}
   @keyframes cookieFall{0%{transform:translate(0,-100px) rotate(0deg)}50%{transform:translate(var(--sway,30px),55vh) rotate(190deg)}100%{transform:translate(0,112vh) rotate(380deg)}}
 
@@ -148,13 +152,14 @@
 <header>
   <div class="wrap header-in">
     <a href="index.html" aria-label="Fookies Cookies home"><img class="logo-img" src="logo.png?v=2" alt="Fookies Cookies logo"></a>
-    <nav class="header-cta">
-      <a class="tab" href="index.html">The Cookies</a>
-      <a class="tab active" href="info.html">Why Fookies</a>
-      <a class="tab" href="events.html">Book an Event</a>
-      <a class="btn" href="order.html">Order Now</a>
-    </nav>
+    <button class="burger" id="burgerBtn" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
   </div>
+  <nav class="menu" id="menuPanel">
+      <a class="tab" href="index.html">The Cookies</a>
+            <a class="tab active" href="info.html">Why Fookies</a>
+            <a class="tab" href="events.html">Book an Event</a>
+            <a class="btn" href="order.html">Order Now</a>
+  </nav>
 </header>
 
 <section class="page-hero">
@@ -334,22 +339,6 @@
 </footer>
 <a class="btn float-order" id="floatOrder" href="order.html">Order Now</a>
 
-<script>
-  var siteHeader = document.querySelector('header');
-  var ticking = false;
-  function onScroll(){
-    if (ticking) return;
-    ticking = true;
-    requestAnimationFrame(function(){
-      var y = window.scrollY;
-      if (y > 90) siteHeader.classList.add('scrolled');
-      else if (y < 15) siteHeader.classList.remove('scrolled');
-      ticking = false;
-    });
-  }
-  window.addEventListener('scroll', onScroll, {passive:true});
-  onScroll();
-</script>
 
 <script>
   (function(){
@@ -394,6 +383,22 @@
     }
     window.addEventListener('scroll', tick, {passive:true});
     tick();
+  })();
+</script>
+<script>
+  (function(){
+    var btn = document.getElementById('burgerBtn'), panel = document.getElementById('menuPanel');
+    if (!btn || !panel) return;
+    function close(){ btn.classList.remove('open'); panel.classList.remove('open'); btn.setAttribute('aria-expanded','false'); }
+    btn.addEventListener('click', function(e){
+      e.stopPropagation();
+      var open = panel.classList.toggle('open');
+      btn.classList.toggle('open', open);
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    panel.addEventListener('click', function(e){ if (e.target.closest('a')) close(); });
+    document.addEventListener('click', function(e){ if (!e.target.closest('header')) close(); });
+    document.addEventListener('keydown', function(e){ if (e.key === 'Escape') close(); });
   })();
 </script>
 </body>
