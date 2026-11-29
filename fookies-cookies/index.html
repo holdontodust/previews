@@ -85,6 +85,18 @@
   .plan .p-note{color:var(--muted);font-size:14.5px;font-weight:700}
   .buybox .center{text-align:center}
   .buybox .fine{color:var(--muted);font-size:14.5px;text-align:center;margin-top:16px}
+  .vs-card{max-width:920px;margin:0 auto;background:#fff;border:1px solid var(--line);border-radius:26px;overflow:hidden;box-shadow:0 24px 50px rgba(43,10,56,.1)}
+  .vs{width:100%;border-collapse:collapse;font-size:16.5px}
+  .vs th,.vs td{padding:15px 18px;text-align:left;vertical-align:top}
+  .vs thead th{font-family:'Fraunces',serif;font-size:19px;color:var(--purple);border-bottom:2px solid var(--line)}
+  .vs thead th.us{color:var(--pink-dark)}
+  .vs th.us,.vs td.us{background:#FDEBF4}
+  .vs td.us{font-weight:800}
+  .vs td.lbl{font-weight:900;color:var(--purple);white-space:nowrap}
+  .vs td.them{color:var(--muted)}
+  .vs .ck{color:#1E9E4F;font-weight:900;margin-right:7px}
+  .vs .xx{color:#D93A2B;font-weight:900;margin-right:7px}
+  @media(max-width:700px){.vs{font-size:14px}.vs th,.vs td{padding:11px 10px}.vs td.lbl{white-space:normal}}
   .more{background:var(--purple);text-align:center}
   .more h2{color:#fff;font-size:clamp(28px,4.4vw,40px);font-weight:900;max-width:700px;margin:0 auto}
   .more h2 em{font-style:normal;color:var(--gold)}
@@ -203,6 +215,27 @@
   </div>
 </section>
 
+<section id="compare" style="padding-top:10px">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kicker">The Difference</p>
+      <h2>Fookies vs. regular cookies</h2>
+    </div>
+    <div class="vs-card">
+      <table class="vs">
+        <thead><tr><th></th><th class="us">Fookies</th><th>Regular Cookies</th></tr></thead>
+        <tbody>
+          <tr><td class="lbl">Ingredients</td><td class="us"><span class="ck">✓</span>All natural, nothing artificial</td><td class="them"><span class="xx">✕</span>Artificial flavors and dyes</td></tr>
+          <tr><td class="lbl">Sugar</td><td class="us"><span class="ck">✓</span>Low natural sugar</td><td class="them"><span class="xx">✕</span>Loaded with refined sugar</td></tr>
+          <tr><td class="lbl">Seed oils</td><td class="us"><span class="ck">✓</span>None, ever</td><td class="them"><span class="xx">✕</span>Baked with them</td></tr>
+          <tr><td class="lbl">Butter &amp; eggs</td><td class="us"><span class="ck">✓</span>Grass fed butter, pasture raised eggs</td><td class="them"><span class="xx">✕</span>The cheap stuff</td></tr>
+          <tr><td class="lbl">Giving back</td><td class="us"><span class="ck">✓</span>One cookie donated for every one sold</td><td class="them"><span class="xx">✕</span>Nothing</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
 <section id="order" style="padding-top:10px">
   <div class="wrap">
     <div class="buybox">
@@ -236,7 +269,7 @@
 <section class="more">
   <div class="wrap">
     <h2>Every cookie you buy gives one to <em>someone else</em>.</h2>
-    <p>The head-to-head, the tests, the one-for-one story, event booking and every question answered, all on the Why Fookies tab.</p>
+    <p>The tests, the one-for-one story, event booking and every question answered, all on the Why Fookies tab.</p>
     <a class="btn" href="info.html">Why Fookies</a>
   </div>
 </section>
