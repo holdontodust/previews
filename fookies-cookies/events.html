@@ -231,9 +231,13 @@
 
 <script>
   (function(){
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     var flavors = ['bowl-choc.jpg','bowl-bday.jpg','bowl-cinni.jpg','bowl-oreo.jpg'];
-    document.addEventListener('click', function(){
+    for (var p = 0; p < flavors.length; p++){ var pre = new Image(); pre.src = flavors[p]; }
+    var last = 0;
+    function rain(){
+      var now = Date.now();
+      if (now - last < 600) return;
+      last = now;
       if (document.querySelectorAll('.rain-cookie').length > 40) return;
       for (var i = 0; i < 14; i++){
         var img = document.createElement('img');
@@ -250,7 +254,12 @@
         img.addEventListener('animationend', function(){ this.remove(); });
         document.body.appendChild(img);
       }
-    });
+    }
+    document.addEventListener('pointerdown', rain);
+    document.addEventListener('click', rain);
+    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+      window.addEventListener('load', function(){ setTimeout(rain, 900); });
+    }
   })();
 </script>
 
