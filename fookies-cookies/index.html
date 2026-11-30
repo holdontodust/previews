@@ -42,25 +42,16 @@
   .header-cta .btn{padding:11px 22px;font-size:14.5px}
   @media (prefers-reduced-motion: reduce){.header-in,.logo-img,.tab{transition:none}}
   section{padding:70px 0}
-  .hero{padding:30px 0 38px;background:radial-gradient(900px 520px at 68% 32%,rgba(255,255,255,.65) 0%,rgba(255,255,255,0) 60%)}
-  .spiral{position:relative;max-width:880px;margin:0 auto;aspect-ratio:5/6}
-  .spiral-line{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;animation:sp-line 1.4s ease both}
-  .sp-kicker{position:absolute;top:1%;left:2%;margin:0;text-align:left;animation:sp-in .6s .05s ease both}
-  .hero h1{position:absolute;top:7%;left:2%;width:66%;text-align:left;font-size:clamp(37px,10.6vw,78px);font-weight:900;line-height:1.04;margin:0;animation:sp-in .6s .18s ease both}
+  .hero{padding:46px 0 40px;text-align:center;background:radial-gradient(1000px 500px at 50% -80px,rgba(255,255,255,.7) 0%,rgba(255,255,255,0) 62%)}
+  .hero h1{font-size:clamp(40px,6vw,60px);font-weight:900;max-width:800px;margin:0 auto}
   .hero h1 em{font-style:normal;color:var(--pink)}
-  .sp-cup{position:absolute;left:53%;top:31%;width:42%;animation:sp-in .7s .3s cubic-bezier(.2,.9,.3,1.25) both}
-  .sp-cup img{width:100%;display:block;filter:drop-shadow(0 16px 18px rgba(43,10,56,.20));animation:cup-float 6s 1.2s ease-in-out infinite alternate}
-  .sp-mini{position:absolute;border-radius:50%;object-fit:cover;border:3px solid #fff;box-shadow:0 10px 22px rgba(43,10,56,.22);aspect-ratio:1;animation:sp-in .5s ease both}
-  .sp-mini.m1{left:8%;top:45%;width:11%;animation-delay:.55s}
-  .sp-mini.m2{left:11.5%;top:59%;width:7%;animation-delay:.68s}
-  .sp-mini.m3{left:14%;top:69.5%;width:4.5%;animation-delay:.8s}
-  .sp-deal{position:absolute;left:2%;top:80%;text-align:left;animation:sp-in .6s .42s ease both}
-  .deal-badge{display:inline-block;background:var(--pink);color:#fff;font-weight:900;font-size:clamp(19px,5vw,32px);padding:13px 26px;border-radius:999px;box-shadow:0 16px 34px rgba(232,25,124,.38)}
-  .deal-sub{color:var(--purple);font-weight:800;margin-top:12px;font-size:clamp(14.5px,3.9vw,17px)}
-  @keyframes sp-in{from{opacity:0;transform:translateY(14px) scale(.97)}to{opacity:1;transform:none}}
-  @keyframes sp-line{from{opacity:0}to{opacity:.38}}
-  @keyframes cup-float{from{transform:translateY(0)}to{transform:translateY(-7px)}}
-  @media (prefers-reduced-motion: reduce){.spiral-line,.sp-kicker,.hero h1,.sp-cup,.sp-cup img,.sp-mini,.sp-deal{animation:none}}
+  .hero .lede{font-size:19px;color:var(--muted);max-width:600px;margin:16px auto 0}
+  .stage{width:min(190px,31vw);margin:10px auto 0}
+  .stage-cup{width:100%;display:block;filter:drop-shadow(0 16px 18px rgba(43,10,56,.20))}
+      .stage-price{font-weight:900;color:var(--purple);font-size:20px;margin-top:16px}
+  .deal{margin-top:12px}
+  .deal-badge{display:inline-block;background:var(--pink);color:#fff;font-weight:900;font-size:clamp(25px,5.6vw,36px);padding:15px 32px;border-radius:999px;box-shadow:0 16px 34px rgba(232,25,124,.38)}
+  .deal-sub{color:var(--purple);font-weight:800;margin-top:14px;font-size:16.5px}
   .why-choose{padding:60px 0 6px;text-align:center}
   .why-choose h2{font-size:clamp(32px,5vw,46px);font-weight:900}
   .table-scroll{overflow:hidden;margin-top:30px;border-radius:26px;box-shadow:0 24px 50px rgba(43,10,56,.16)}
@@ -182,20 +173,14 @@
 
 <section class="hero">
   <div class="wrap">
-    <div class="spiral">
-      <svg class="spiral-line" viewBox="0 0 100 120" aria-hidden="true"><defs><linearGradient id="spgrad" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#7B1E6E"/><stop offset="1" stop-color="#E8197C"/></linearGradient></defs><path d="M 70.7 56.0 L 70.6 56.2 L 70.5 56.5 L 70.3 56.7 L 70.2 56.9 L 70.0 57.2 L 69.8 57.4 L 69.6 57.6 L 69.4 57.8 L 69.1 57.9 L 68.8 58.1 L 68.5 58.2 L 68.2 58.4 L 67.9 58.5 L 67.6 58.5 L 67.2 58.6 L 66.9 58.6 L 66.5 58.6 L 66.2 58.6 L 65.8 58.6 L 65.4 58.5 L 65.0 58.4 L 64.6 58.3 L 64.2 58.1 L 63.9 57.9 L 63.5 57.7 L 63.1 57.4 L 62.8 57.1 L 62.4 56.8 L 62.1 56.4 L 61.8 56.1 L 61.5 55.6 L 61.3 55.2 L 61.1 54.7 L 60.9 54.2 L 60.7 53.7 L 60.6 53.2 L 60.5 52.6 L 60.5 52.0 L 60.5 51.4 L 60.5 50.8 L 60.6 50.2 L 60.8 49.6 L 60.9 48.9 L 61.2 48.3 L 61.5 47.7 L 61.8 47.1 L 62.2 46.5 L 62.6 45.9 L 63.1 45.4 L 63.7 44.8 L 64.3 44.3 L 64.9 43.9 L 65.6 43.4 L 66.3 43.0 L 67.1 42.7 L 67.9 42.4 L 68.8 42.2 L 69.7 42.0 L 70.6 41.9 L 71.5 41.8 L 72.5 41.9 L 73.5 41.9 L 74.5 42.1 L 75.5 42.4 L 76.5 42.7 L 77.5 43.1 L 78.5 43.6 L 79.5 44.2 L 80.5 44.8 L 81.4 45.6 L 82.3 46.4 L 83.1 47.3 L 83.9 48.3 L 84.7 49.3 L 85.3 50.5 L 85.9 51.7 L 86.5 53.0 L 86.9 54.3 L 87.3 55.7 L 87.5 57.2 L 87.7 58.7 L 87.7 60.3 L 87.6 61.8 L 87.4 63.4 L 87.1 65.1 L 86.7 66.7 L 86.1 68.3 L 85.4 70.0 L 84.6 71.6 L 83.6 73.1 L 82.5 74.7 L 81.2 76.2 L 79.8 77.6 L 78.3 78.9 L 76.7 80.2 L 74.9 81.3 L 73.0 82.4 L 71.0 83.3 L 68.9 84.1 L 66.7 84.8 L 64.4 85.3 L 62.0 85.7 L 59.6 85.8 L 57.0 85.8 L 54.5 85.7 L 51.8 85.3 L 49.2 84.7 L 46.6 83.9 L 43.9 82.9 L 41.3 81.7 L 38.7 80.3 L 36.2 78.6 L 33.7 76.8 L 31.4 74.7 L 29.1 72.4 L 27.0 69.9 L 25.0 67.1 L 23.2 64.2 L 21.5 61.1 L 20.1 57.8 L 18.9 54.3 L 17.9 50.7 L 17.1 46.9 L 16.6 43.0 L 16.4 39.0 L 16.5 34.9 L 16.9 30.7 L 17.7 26.4 L 18.7 22.2 L 20.1 17.9" fill="none" stroke="url(#spgrad)" stroke-width="1.1" stroke-linecap="round"/></svg>
-      <p class="kicker sp-kicker">Gourmet Mini Cookies</p>
-      <h1>Fook, that's a <em>good</em> cookie.</h1>
-      <div class="sp-cup">
-        <img src="hero-cup-final.webp" alt="A Fookies cup overflowing with mini chocolate chip cookies">
-      </div>
-      <img class="sp-mini m1" src="bowl-choc.jpg" alt="">
-      <img class="sp-mini m2" src="bowl-oreo.jpg" alt="">
-      <img class="sp-mini m3" src="bowl-bday.jpg" alt="">
-      <div class="sp-deal">
-        <span class="deal-badge">✦ Buy 3, Get 1 Free ✦</span>
-        <p class="deal-sub">On every cup. Mix and match all four flavors.</p>
-      </div>
+    <p class="kicker">Gourmet Mini Cookies</p>
+    <h1>Fook, that's a <em>good</em> cookie.</h1>
+    <div class="stage">
+      <img class="stage-cup" src="hero-cup-final.webp" alt="A Fookies cup overflowing with mini chocolate chip cookies">
+    </div>
+    <div class="deal">
+      <span class="deal-badge">✦ Buy 3, Get 1 Free ✦</span>
+      <p class="deal-sub">On every cup. Mix and match all four flavors.</p>
     </div>
   </div>
 </section>
