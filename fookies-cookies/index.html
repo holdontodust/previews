@@ -373,9 +373,7 @@
     }
     document.addEventListener('pointerdown', rain);
     document.addEventListener('click', rain);
-    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
-      window.addEventListener('load', function(){ setTimeout(rain, 900); });
-    }
+    window.addEventListener('load', function(){ setTimeout(rain, 900); });
   })();
 </script>
 
