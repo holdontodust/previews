@@ -48,18 +48,18 @@
   .deal-sub{color:var(--purple);font-weight:800;margin-top:14px;font-size:16.5px}
   .why-choose{padding:60px 0 6px;text-align:center}
   .why-choose h2{font-size:clamp(32px,5vw,46px);font-weight:900}
-  .table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin-top:30px;border-radius:26px;box-shadow:0 24px 50px rgba(43,10,56,.16)}
-  table.compare{border-collapse:separate;border-spacing:0;width:100%;min-width:660px;background:#fff;font-size:15px;line-height:1.35}
-  .compare th,.compare td{padding:14px 12px;text-align:center;vertical-align:middle}
-  .compare thead th{font-size:17px;font-weight:900}
-  .compare thead th.us{background:var(--pink);color:#fff;font-size:21px}
+  .table-scroll{overflow:hidden;margin-top:30px;border-radius:26px;box-shadow:0 24px 50px rgba(43,10,56,.16)}
+  table.compare{border-collapse:separate;border-spacing:0;width:100%;table-layout:fixed;background:#fff;font-size:12.5px;line-height:1.35}
+  .compare th,.compare td{padding:10px 6px;text-align:center;vertical-align:middle;word-wrap:break-word}
+  .compare thead th{font-size:13px;font-weight:900}
+  .compare thead th.us{background:var(--pink);color:#fff;font-size:16px}
   .compare thead th.them{background:#E7E2EC;color:#8A8494}
   .compare thead th.them s{text-decoration-thickness:3px}
   .compare td.us{background:#F23D92;color:#fff;font-weight:800}
   .compare tbody tr:nth-child(even) td.us{background:var(--pink)}
   .compare td.them{background:#F5F2F7;color:#8A8494;font-weight:600}
   .compare tbody tr:nth-child(even) td.them{background:#ECE9F1}
-  .compare td.lbl,.compare thead th.lbl{background:#fff;color:var(--ink);font-weight:900;text-align:left;padding-left:18px;white-space:nowrap}
+  .compare td.lbl,.compare thead th.lbl{background:#fff;color:var(--ink);font-weight:900;text-align:left;padding-left:10px;font-size:12px}
   .compare .ck{margin-right:6px}
   .compare .xx{color:#B0A9BA;margin-right:6px}
     .marquee{background:var(--pink);color:#fff;overflow:hidden;padding:13px 0}
@@ -212,6 +212,7 @@
     <h2>Why Choose Fookies</h2>
     <div class="table-scroll">
       <table class="compare">
+        <colgroup><col style="width:17%"><col style="width:26%"><col style="width:19%"><col style="width:19%"><col style="width:19%"></colgroup>
         <thead><tr>
           <th class="lbl"></th>
           <th class="us">FOOKIES</th>
@@ -222,9 +223,11 @@
         <tbody>
           <tr><td class="lbl">The cookie</td><td class="us"><span class="ck">✓</span>Two-bite minis, by the cup</td><td class="them">One giant cookie, 4 servings</td><td class="them">Giant loaded singles</td><td class="them">Big single cookies</td></tr>
           <tr><td class="lbl">Sugar</td><td class="us"><span class="ck">✓</span>Low natural sugar</td><td class="them"><span class="xx">✕</span>Very high, refined</td><td class="them"><span class="xx">✕</span>Very high, refined</td><td class="them"><span class="xx">✕</span>High, refined</td></tr>
+          <tr><td class="lbl">Ingredients</td><td class="us"><span class="ck">✓</span>100% all natural, nothing artificial</td><td class="them"><span class="xx">✕</span>Artificial flavors, dyes &amp; preservatives</td><td class="them"><span class="xx">✕</span>Artificial flavors, dyes &amp; preservatives</td><td class="them"><span class="xx">✕</span>Artificial flavors, dyes &amp; preservatives</td></tr>
+          <tr><td class="lbl">Seed oils</td><td class="us"><span class="ck">✓</span>None, ever</td><td class="them"><span class="xx">✕</span>Soybean, canola &amp; sunflower oils</td><td class="them"><span class="xx">✕</span>Soybean, canola &amp; sunflower oils</td><td class="them"><span class="xx">✕</span>Soybean, canola &amp; sunflower oils</td></tr>
           <tr><td class="lbl">Flour</td><td class="us"><span class="ck">✓</span>Unbleached flour</td><td class="them"><span class="xx">✕</span>Enriched, bleached</td><td class="them"><span class="xx">✕</span>Enriched, bleached</td><td class="them"><span class="xx">✕</span>Enriched, bleached</td></tr>
           <tr><td class="lbl">Butter &amp; eggs</td><td class="us"><span class="ck">✓</span>Grass fed butter, pasture raised eggs</td><td class="them"><span class="xx">✕</span>The standard stuff</td><td class="them"><span class="xx">✕</span>The standard stuff</td><td class="them"><span class="xx">✕</span>The standard stuff</td></tr>
-          <tr><td class="lbl">Seed oils</td><td class="us"><span class="ck">✓</span>None, ever</td><td class="them"><span class="xx">✕</span>In the mix</td><td class="them"><span class="xx">✕</span>In the mix</td><td class="them"><span class="xx">✕</span>In the mix</td></tr>
+          <tr><td class="lbl">Protein</td><td class="us"><span class="ck">✓</span>Protein packed</td><td class="them"><span class="xx">✕</span>Basically none</td><td class="them"><span class="xx">✕</span>Basically none</td><td class="them"><span class="xx">✕</span>Basically none</td></tr>
           <tr><td class="lbl">Giving back</td><td class="us"><span class="ck">✓</span>A cookie donated for every cup sold</td><td class="them"><span class="xx">✕</span>Nothing</td><td class="them"><span class="xx">✕</span>Nothing</td><td class="them"><span class="xx">✕</span>Nothing</td></tr>
         </tbody>
       </table>
