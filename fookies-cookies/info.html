@@ -135,6 +135,15 @@
 
   .float-order{position:fixed;left:50%;bottom:22px;transform:translate(-50%,90px) scale(.85);opacity:0;pointer-events:none;z-index:250;font-size:18px;padding:16px 42px;box-shadow:0 18px 38px rgba(43,10,56,.35);transition:transform .45s cubic-bezier(.2,1.6,.4,1),opacity .3s ease}
   .float-order.show{transform:translate(-50%,0) scale(1);opacity:1;pointer-events:auto}
+  .deal-card{position:fixed;right:18px;bottom:18px;z-index:260;width:308px;max-width:calc(100vw - 24px);background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:0 22px 44px rgba(43,10,56,.28);padding:20px 20px 18px;transform:translateY(16px);opacity:0;pointer-events:none;transition:transform .4s ease,opacity .3s ease}
+  .deal-card.show{transform:translateY(0);opacity:1;pointer-events:auto}
+  .deal-card h3{font-size:19px;font-weight:900;color:var(--purple);line-height:1.25;margin-bottom:6px}
+  .deal-card h3 em{font-style:normal;color:var(--pink)}
+  .deal-card p{font-size:14px;color:var(--muted);margin-bottom:12px}
+  .deal-card input{width:100%;box-sizing:border-box;font:inherit;font-size:15px;padding:11px 14px;border:1px solid var(--line);border-radius:12px;background:#FDF2F7;margin-bottom:9px;color:var(--purple)}
+  .deal-card .x{position:absolute;top:8px;right:12px;background:none;border:0;font-size:20px;line-height:1;color:var(--muted);cursor:pointer;padding:4px}
+  .deal-card .done{font-size:16px;font-weight:800;color:var(--purple);text-align:center;padding:10px 0 4px;margin:0}
+  @media(max-width:700px){.deal-card{right:12px;left:12px;width:auto;bottom:84px}}
   @media(prefers-reduced-motion:reduce){.float-order{transition:opacity .2s ease}}
   .burger{position:absolute;left:2px;top:50%;transform:translateY(-50%);background:none;border:none;cursor:pointer;padding:10px 6px;display:flex;flex-direction:column;gap:5px;z-index:5}
   .burger span{display:block;width:25px;height:3.5px;border-radius:99px;background:var(--purple);transition:transform .25s ease,opacity .2s ease}
@@ -341,6 +350,17 @@
   </div>
 </footer>
 <a class="btn float-order" id="floatOrder" href="order.html">Order Now</a>
+<div class="deal-card" id="dealCard" role="dialog" aria-label="Get an extra 10 percent off your first order">
+  <button class="x" id="dealClose" aria-label="Close">&times;</button>
+  <form id="dealForm">
+    <h3>Get an extra <em>10% off</em> your first order</h3>
+    <p>Drop your email and number and we will send your code.</p>
+    <input type="email" name="email" placeholder="Email" required autocomplete="email">
+    <input type="tel" name="phone" placeholder="Phone number" required autocomplete="tel">
+    <button class="btn" type="submit" style="width:100%">Claim My 10% Off</button>
+  </form>
+  <p class="done" id="dealDone" hidden>You're in! Watch your inbox for your 10% off code.</p>
+</div>
 
 
 <script>
@@ -407,6 +427,18 @@
     panel.addEventListener('click', function(e){ if (e.target.closest('a')) close(); });
     document.addEventListener('click', function(e){ if (!e.target.closest('header')) close(); });
     document.addEventListener('keydown', function(e){ if (e.key === 'Escape') close(); });
+  })();
+</script>
+<script>
+  (function(){
+    var card = document.getElementById('dealCard');
+    setTimeout(function(){ card.classList.add('show'); }, 2500);
+    document.getElementById('dealClose').addEventListener('click', function(){ card.classList.remove('show'); });
+    document.getElementById('dealForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      document.getElementById('dealForm').hidden = true;
+      document.getElementById('dealDone').hidden = false;
+    });
   })();
 </script>
 </body>
