@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fookies Cookies — Gourmet Mini Cookies</title>
+<meta name="description" content="Fookies Cookies: gourmet two-bite mini cookies. All natural, just 1g of sugar per cookie, no seed oils, no artificial ingredients. Buy 3, Get 1 Free.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Fookies Cookies — Gourmet Mini Cookies">
+<meta property="og:description" content="Gourmet two-bite mini cookies. All natural, just 1g of sugar per cookie, no seed oils, no artificial ingredients. Buy 3, Get 1 Free.">
+<meta property="og:image" content="https://holdontodust.github.io/previews/fc-7k2x9/og-share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://holdontodust.github.io/previews/fc-7k2x9/og-share.jpg">
+<link rel="icon" type="image/jpeg" href="logo-round.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,900&family=Nunito:wght@400;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --pink:#E8268F; --pink-dark:#C2146F; --purple:#2B0A38; --purple-2:#45145C;
+    --cream:#F9EDF9; --ink:#33123F; --muted:#7A6484; --line:#F3D9E4; --gold:#FFC53D;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Nunito',sans-serif;color:var(--ink);background:transparent;line-height:1.55;font-size:17px}
+  img{max-width:100%;display:block}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+  h1,h2,h3{font-family:'Fraunces',serif;line-height:1.12;color:var(--purple)}
+  .kicker{font-weight:900;letter-spacing:.22em;text-transform:uppercase;font-size:13px;color:var(--pink);margin-bottom:14px}
+  .btn{display:inline-block;background:var(--pink);color:#fff;font-weight:900;text-decoration:none;padding:15px 32px;border-radius:999px;font-size:16.5px;box-shadow:0 10px 24px rgba(232,38,143,.35);transition:transform .15s ease,background .15s ease}
+  .btn:hover{background:var(--pink-dark);transform:translateY(-2px)}
+  .bar{background:var(--purple);color:#fff;text-align:center;font-weight:800;font-size:14.5px;padding:10px 16px}
+  .bar b{color:var(--gold)}
+  header{position:sticky;top:0;z-index:50;background:#FDF2F7;border-bottom:1px solid var(--line)}
+  .header-in{display:flex;flex-direction:column;align-items:center;padding:10px 0 8px;gap:12px;position:relative}
+  .logo-img{height:88px;width:auto}
+  footer .logo-img{height:88px}
+  .header-cta{display:flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:center}
+  .tab{font-weight:900;font-size:14.5px;text-decoration:none;color:var(--purple);padding:10px 20px;border-radius:999px;border:2px solid var(--line);background:#fff;transition:padding .25s ease}
+  .tab:hover{border-color:var(--pink)}
+  .tab.active{background:var(--pink);border-color:var(--pink);color:#fff}
+  .header-cta .btn{padding:11px 22px;font-size:14.5px}
+  @media (prefers-reduced-motion: reduce){.header-in,.logo-img,.tab{transition:none}}
+  section{padding:70px 0}
+  .hero{padding:46px 0 40px;text-align:center;background:radial-gradient(1000px 500px at 50% -80px,rgba(255,255,255,.7) 0%,rgba(255,255,255,0) 62%)}
+  .hero h1{font-size:clamp(40px,6vw,60px);font-weight:900;max-width:800px;margin:0 auto}
+  .hero h1 em{font-style:normal;color:var(--pink)}
+  .hero .lede{font-size:19px;color:var(--muted);max-width:600px;margin:16px auto 0}
+  .stage{width:min(190px,31vw);margin:10px auto 0}
+  .stage-cup{width:100%;display:block}
+      .stage-price{font-weight:900;color:var(--purple);font-size:20px;margin-top:16px}
+  .deal{margin-top:12px}
+  .hero .sugar-line{margin-top:16px;font-size:21px;font-weight:800;color:var(--purple)}
+  .hero .sugar-line b{color:var(--pink);font-weight:900}
+  .deal-badge{display:inline-block;background:var(--pink);color:#fff;font-weight:900;font-size:clamp(25px,5.6vw,36px);padding:15px 32px;border-radius:999px;box-shadow:0 16px 34px rgba(232,25,124,.38)}
+  .deal-sub{color:var(--purple);font-weight:800;margin-top:14px;font-size:16.5px}
+  .why-choose{padding:60px 0 6px;text-align:center}
+  .why-choose h2{font-size:clamp(32px,5vw,46px);font-weight:900}
+  .table-scroll{overflow:hidden;margin-top:30px;border-radius:26px;box-shadow:0 24px 50px rgba(43,10,56,.16)}
+  table.compare{border-collapse:separate;border-spacing:0;width:100%;table-layout:fixed;background:#fff;font-size:11px;line-height:1.35}
+  .compare th,.compare td{padding:9px 5px;text-align:center;vertical-align:middle}
+  .compare thead th{font-size:12px;font-weight:900}
+  .compare thead th.us{background:var(--pink);color:#fff;font-size:14px}
+  .compare thead th.them{background:#E7E2EC;color:#8A8494}
+  .compare thead th.them s{text-decoration-thickness:3px}
+  .compare td.us{background:#F23D92;color:#fff;font-weight:800}
+  .compare tbody tr:nth-child(even) td.us{background:var(--pink)}
+  .compare td.them{background:#F5F2F7;color:#8A8494;font-weight:600;font-size:10.5px}
+  .compare tbody tr:nth-child(even) td.them{background:#ECE9F1}
+  .compare td.lbl,.compare thead th.lbl{background:#fff;color:var(--ink);font-weight:900;text-align:left;padding-left:10px;font-size:11px}
+  .compare .ck{margin-right:6px}
+  .compare .xx{color:#B0A9BA;margin-right:6px}
+    .marquee{background:var(--pink);color:#fff;overflow:hidden;padding:13px 0}
+  .marquee-track{display:flex;width:max-content;animation:mq 28s linear infinite}
+  .marquee-group{display:flex;align-items:center}
+  .mq-item{font-weight:900;letter-spacing:.13em;font-size:15px;text-transform:uppercase;padding:0 16px;white-space:nowrap}
+  .mq-sep{color:var(--gold);font-size:15px}
+  @keyframes mq{to{transform:translateX(-50%)}}
+  @media (prefers-reduced-motion: reduce){.marquee-track{animation:none}}
+  .sec-head{max-width:720px;margin:0 auto 40px;text-align:center}
+  .sec-head h2{font-size:clamp(32px,4.6vw,46px);font-weight:900}
+  .sec-head p{color:var(--muted);margin-top:12px;font-size:18px}
+  .flavors{display:grid;grid-template-columns:1fr 1fr;gap:22px;max-width:1020px;margin:0 auto}
+  @media(max-width:760px){.flavors{grid-template-columns:1fr}}
+  .flavor{background:#fff;border:1px solid var(--line);border-radius:24px;overflow:hidden;box-shadow:0 14px 30px rgba(43,10,56,.06)}
+  .flavor .photo-wrap{position:relative}
+  .flavor .photo{width:100%;aspect-ratio:4/3;object-fit:cover}
+  .flavor .mini-pill{position:absolute;left:16px;bottom:16px;background:var(--purple);color:#fff;font-size:12.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;padding:8px 14px;border-radius:999px;box-shadow:0 8px 20px rgba(43,10,56,.35)}
+  .flavor .body{padding:24px 26px 28px}
+  .flavor .tag{font-size:12.5px;font-weight:900;letter-spacing:.14em;text-transform:uppercase;color:var(--pink)}
+  .flavor h3{font-size:27px;font-weight:900;margin:6px 0 8px}
+  .flavor p{color:var(--muted);font-size:16.5px}
+  .price-row{display:flex;align-items:baseline;gap:12px;margin-top:16px;flex-wrap:wrap}
+  .price-row .price{font-family:'Fraunces',serif;font-size:25px;font-weight:900;color:var(--purple)}
+  .price-row .sub{font-weight:800;color:var(--pink);font-size:15px}
+  .buybox{max-width:920px;margin:0 auto;background:#fff;border:1px solid var(--line);border-radius:26px;padding:38px;box-shadow:0 24px 50px rgba(43,10,56,.1)}
+  @media(max-width:700px){.buybox{padding:26px 20px}}
+  .buybox h2{font-size:clamp(30px,4.4vw,42px);font-weight:900;text-align:center}
+  .buybox .from{text-align:center;color:var(--muted);margin-top:8px;font-size:17px}
+  .pick-row{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:28px 0}
+  @media(max-width:700px){.pick-row{grid-template-columns:repeat(2,1fr)}}
+  .pick img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:16px}
+  .pick span{display:block;text-align:center;font-weight:900;font-size:14.5px;color:var(--purple);margin-top:8px}
+  .plan-row{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:26px}
+  @media(max-width:700px){.plan-row{grid-template-columns:1fr}}
+  .plan{border:2px solid var(--line);border-radius:18px;padding:20px 22px;text-align:center}
+  .plan.save{border-color:var(--pink);background:#FFF2F8}
+  .plan .p-name{font-weight:900;color:var(--purple);font-size:16px}
+  .plan .p-price{font-family:'Fraunces',serif;font-size:32px;font-weight:900;color:var(--purple)}
+  .plan .p-note{color:var(--muted);font-size:14.5px;font-weight:700}
+  .buybox .center{text-align:center}
+  .buybox .fine{color:var(--muted);font-size:14.5px;text-align:center;margin-top:16px}
+  .vs-card{max-width:920px;margin:0 auto;background:#fff;border:1px solid var(--line);border-radius:26px;overflow:hidden;box-shadow:0 24px 50px rgba(43,10,56,.1)}
+  .vs{width:100%;border-collapse:collapse;font-size:16.5px}
+  .vs th,.vs td{padding:15px 18px;text-align:left;vertical-align:top}
+  .vs thead th{font-family:'Fraunces',serif;font-size:19px;color:var(--purple);border-bottom:2px solid var(--line)}
+  .vs thead th.us{color:var(--pink-dark)}
+  .vs th.us,.vs td.us{background:#FDEBF4}
+  .vs td.us{font-weight:800}
+  .vs td.lbl{font-weight:900;color:var(--purple);white-space:nowrap}
+  .vs td.them{color:var(--muted)}
+  .vs .ck{color:#1E9E4F;font-weight:900;margin-right:7px}
+  .vs .xx{color:#D93A2B;font-weight:900;margin-right:7px}
+  @media(max-width:700px){.vs{font-size:14px}.vs th,.vs td{padding:11px 10px}.vs td.lbl{white-space:normal}}
+  .more{background:var(--purple);text-align:center}
+  .more h2{color:#fff;font-size:clamp(28px,4.4vw,40px);font-weight:900;max-width:700px;margin:0 auto}
+  .more h2 em{font-style:normal;color:var(--gold)}
+  .more p{color:#E9CFF2;font-size:18px;margin:14px auto 26px;max-width:560px}
+  .more .btn{background:#fff;color:var(--pink-dark);box-shadow:0 12px 26px rgba(0,0,0,.25)}
+  footer{background:var(--purple);color:#E9CFF2;padding:56px 0 40px;text-align:center;border-top:1px solid var(--purple-2)}
+  footer .logo-img{margin:0 auto 18px}
+  footer p{font-size:15px;margin-top:8px}
+  footer .tagline{font-family:'Fraunces',serif;font-size:20px;color:#fff;font-weight:700}
+  footer .foot-tabs{margin-top:16px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+  footer .foot-tabs a{color:#fff;font-weight:800;text-decoration:none;border:1.5px solid var(--purple-2);padding:8px 18px;border-radius:999px;font-size:14.5px}
+  footer .foot-tabs a:hover{border-color:var(--pink)}
+
+  .float-order{position:fixed;left:50%;bottom:22px;transform:translate(-50%,90px) scale(.85);opacity:0;pointer-events:none;z-index:250;font-size:18px;padding:16px 42px;box-shadow:0 18px 38px rgba(43,10,56,.35);transition:transform .45s cubic-bezier(.2,1.6,.4,1),opacity .3s ease}
+  .float-order.show{transform:translate(-50%,0) scale(1);opacity:1;pointer-events:auto}
+  @media(prefers-reduced-motion:reduce){.float-order{transition:opacity .2s ease}}
+  .burger{position:absolute;left:2px;top:50%;transform:translateY(-50%);background:none;border:none;cursor:pointer;padding:10px 6px;display:flex;flex-direction:column;gap:5px;z-index:5}
+  .burger span{display:block;width:25px;height:3.5px;border-radius:99px;background:var(--purple);transition:transform .25s ease,opacity .2s ease}
+  .burger.open span:nth-child(1){transform:translateY(8.5px) rotate(45deg)}
+  .burger.open span:nth-child(2){opacity:0}
+  .burger.open span:nth-child(3){transform:translateY(-8.5px) rotate(-45deg)}
+  .cart-btn{position:absolute;right:14px;top:50%;transform:translateY(-50%);width:52px;height:52px;border-radius:50%;background:var(--pink);display:flex;align-items:center;justify-content:center;box-shadow:0 10px 22px rgba(232,38,143,.4);text-decoration:none;z-index:5}
+  .cart-count{position:absolute;right:-3px;bottom:-3px;background:#fff;color:var(--purple);font-size:13px;font-weight:900;min-width:22px;height:22px;border-radius:999px;display:flex;align-items:center;justify-content:center;border:2px solid var(--pink);padding:0 5px}
+  .menu{display:none;background:#fff;border-top:1px solid var(--line);padding:12px 20px 18px;flex-direction:column;gap:8px}
+  .menu.open{display:flex}
+  .menu .tab{text-align:center;font-size:16px;padding:13px 20px}
+  .menu .btn{text-align:center;margin-top:4px}
+  .rain-cookie{position:fixed;top:-100px;border-radius:50%;pointer-events:none;z-index:300;box-shadow:0 10px 24px rgba(43,10,56,.25);animation:cookieFall linear forwards}
+  @keyframes cookieFall{0%{transform:translate(0,-100px) rotate(0deg)}50%{transform:translate(var(--sway,30px),55vh) rotate(190deg)}100%{transform:translate(0,112vh) rotate(380deg)}}
+
+  body::before{content:"";position:fixed;inset:0;z-index:-1;background:#FDF2F7}
+</style>
+</head>
+<body>
+
+<div class="bar">Buy 3, Get 1 Free on all minis &nbsp;·&nbsp; <b>Fook that's a good cookie.</b></div>
+
+<header>
+  <div class="wrap header-in">
+    <a href="index.html" aria-label="Fookies Cookies home"><img class="logo-img" src="logo.png?v=2" alt="Fookies Cookies logo"></a>
+    <button class="burger" id="burgerBtn" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <a class="cart-btn" href="order.html" aria-label="Your order"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.15 12.1a1.5 1.5 0 0 1-1.5 1.4H7.65a1.5 1.5 0 0 1-1.5-1.4L5 8z"/><path d="M8.5 10.5V6.8a3.5 3.5 0 0 1 7 0v3.7"/></svg><span class="cart-count">0</span></a>
+  </div>
+  <nav class="menu" id="menuPanel">
+      <a class="tab active" href="index.html">The Cookies</a>
+            <a class="tab" href="info.html">Why Fookies</a>
+            <a class="tab" href="events.html">Book an Event</a>
+            <a class="btn" href="order.html">Order Now</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <h1>Fook, that's a <em>good</em> cookie.</h1>
+    <div class="stage">
+      <img class="stage-cup" src="hero-cup-oval.webp" alt="A Fookies cup overflowing with mini chocolate chip cookies">
+    </div>
+    <div class="deal">
+      <span class="deal-badge">✦ Buy 3, Get 1 Free ✦</span>
+      <p class="deal-sub">On every cup. Mix and match all four flavors.</p>
+    </div>
+    <p class="sugar-line">Only <b>1 gram of sugar</b> in every cookie.</p>
+  </div>
+</section>
+
+<div class="marquee" aria-label="All natural, just 1g of sugar per cookie, no seed oils, no artificial ingredients">
+  <div class="marquee-track">
+    <div class="marquee-group">
+      <span class="mq-item">All Natural</span><span class="mq-sep">✦</span>
+      <span class="mq-item">Only 1g Sugar Per Cookie</span><span class="mq-sep">✦</span>
+      <span class="mq-item">No Seed Oils</span><span class="mq-sep">✦</span>
+      <span class="mq-item">No Artificial Ingredients</span><span class="mq-sep">✦</span>
+      <span class="mq-item">Grass Fed Butter</span><span class="mq-sep">✦</span>
+      <span class="mq-item">Pasture Raised Eggs</span><span class="mq-sep">✦</span>
+      <span class="mq-item">Unbleached Flour</span><span class="mq-sep">✦</span>
+      <span class="mq-item">Two-Bite Minis</span><span class="mq-sep">✦</span>
+      <span class="mq-item">Buy 3, Get 1 Free</span><span class="mq-sep">✦</span>
+    </div>
+    <div class="marquee-group" aria-hidden="true">
+      <span class="mq-item">All Natural</span><span class="mq-sep">✦</span>
+      <span class="mq-item">Only 1g Sugar Per Cookie</span><span class="mq-sep">✦</span>
+      <span class="mq-item">No Seed Oils</span><span class="mq-sep">✦</span>
+      <span class="mq-item">No Artificial Ingredients</span><span class="mq-sep">✦</span>
+      <span class="mq-item">Grass Fed Butter</span><span class="mq-sep">✦</span>
+      <span class="mq-item">Pasture Raised Eggs</span><span class="mq-sep">✦</span>
+      <span class="mq-item">Unbleached Flour</span><span class="mq-sep">✦</span>
+      <span class="mq-item">Two-Bite Minis</span><span class="mq-sep">✦</span>
+      <span class="mq-item">Buy 3, Get 1 Free</span><span class="mq-sep">✦</span>
+    </div>
+  </div>
+</div>
+
+<section class="why-choose">
+  <div class="wrap">
+    <h2>Why Choose Fookies</h2>
+    <div class="table-scroll">
+      <table class="compare">
+        <colgroup><col style="width:16%"><col style="width:24%"><col style="width:20%"><col style="width:20%"><col style="width:20%"></colgroup>
+        <thead><tr>
+          <th class="lbl"></th>
+          <th class="us">FOOKIES</th>
+          <th class="them"><s>Cr*mbl</s></th>
+          <th class="them"><s>Cr*ve</s></th>
+          <th class="them"><s>Ins*mnia</s></th>
+        </tr></thead>
+        <tbody>
+          <tr><td class="lbl">The cookie</td><td class="us"><span class="ck">✓</span>Two-bite minis, by the cup</td><td class="them">One giant cookie</td><td class="them">Giant cookie, 2 servings</td><td class="them">Regular-size singles</td></tr>
+          <tr><td class="lbl">Sugar</td><td class="us"><span class="ck">✓</span>Just 1g per cookie</td><td class="them"><span class="xx">✕</span>39g in one cookie</td><td class="them"><span class="xx">✕</span>33g per serving</td><td class="them"><span class="xx">✕</span>19g in one cookie</td></tr>
+          <tr><td class="lbl">Flour</td><td class="us"><span class="ck">✓</span>Unbleached flour</td><td class="them"><span class="xx">✕</span>Unknown?</td><td class="them"><span class="xx">✕</span>Bleached</td><td class="them"><span class="xx">✕</span>Enriched</td></tr>
+          <tr><td class="lbl">Seed oils</td><td class="us"><span class="ck">✓</span>None, ever</td><td class="them"><span class="xx">✕</span>Unknown?</td><td class="them"><span class="xx">✕</span>Soybean oil in the butter blend</td><td class="them"><span class="xx">✕</span>Soybean oil margarine</td></tr>
+          <tr><td class="lbl">Butter &amp; eggs</td><td class="us"><span class="ck">✓</span>Grass fed butter, pasture raised eggs</td><td class="them"><span class="xx">✕</span>The standard stuff</td><td class="them"><span class="xx">✕</span>The standard stuff</td><td class="them"><span class="xx">✕</span>The standard stuff</td></tr>
+          <tr><td class="lbl">Protein</td><td class="us"><span class="ck">✓</span>Protein packed</td><td class="them"><span class="xx">✕</span>6g in one cookie</td><td class="them"><span class="xx">✕</span>3g per serving</td><td class="them"><span class="xx">✕</span>3g in one cookie</td></tr>
+          <tr><td class="lbl">Giving back</td><td class="us"><span class="ck">✓</span>A cookie donated for every cookie sold</td><td class="them"><span class="xx">✕</span>No cookie-for-cookie donation</td><td class="them"><span class="xx">✕</span>No cookie-for-cookie donation</td><td class="them"><span class="xx">✕</span>No cookie-for-cookie donation</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="text-align:center;font-size:12px;color:#6d2150;margin-top:12px">Competitor details from each company's own published nutrition and ingredient info, checked November 2026.</p>
+  </div>
+</section>
+
+<section id="flavors" style="padding-top:54px">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Fookies Signature Cookies</h2>
+    </div>
+    <div class="flavors">
+      <article class="flavor">
+        <div class="photo-wrap"><img class="photo" src="bowl-choc.jpg" alt="A bowl of Fookies mini chocolate chip cookies"><span class="mini-pill">Two-bite mini</span></div>
+        <div class="body">
+          <span class="tag">The Original</span>
+          <h3>Chocolate Chip</h3>
+          <p>The original. Golden minis loaded with regular chocolate chips in every single bite.</p>
+          <div class="price-row"><span class="price">$10</span><span>a cup</span><span class="sub">or $9 with Subscribe &amp; Save</span></div>
+        </div>
+      </article>
+      <article class="flavor">
+        <div class="photo-wrap"><img class="photo" src="bowl-oreo.jpg" alt="A bowl of Fookies Foreo black mini cookies with white chocolate chips"><span class="mini-pill">Two-bite mini</span></div>
+        <div class="body">
+          <span class="tag">Cookies &amp; Cream</span>
+          <h3>Foreo</h3>
+          <p>Black cocoa minis studded with mini white chocolate chips, known for their eye-catching contrast.</p>
+          <div class="price-row"><span class="price">$10</span><span>a cup</span><span class="sub">or $9 with Subscribe &amp; Save</span></div>
+        </div>
+      </article>
+      <article class="flavor">
+        <div class="photo-wrap"><img class="photo" src="bowl-cinni.jpg" alt="A bowl of Fookies Cinni-Mini cookies with chocolate chips and white chocolate chips"><span class="mini-pill">Two-bite mini</span></div>
+        <div class="body">
+          <span class="tag">The Cozy One</span>
+          <h3>Cinni-Mini</h3>
+          <p>Warm cinnamon minis with regular chocolate chips and white chocolate chips together.</p>
+          <div class="price-row"><span class="price">$10</span><span>a cup</span><span class="sub">or $9 with Subscribe &amp; Save</span></div>
+        </div>
+      </article>
+      <article class="flavor">
+        <div class="photo-wrap"><img class="photo" src="bowl-bday.jpg" alt="A bowl of Fookies Birthday Cake mini cookies with sprinkles and white chocolate chips"><span class="mini-pill">Two-bite mini</span></div>
+        <div class="body">
+          <span class="tag">The Party One</span>
+          <h3>Birthday Cake</h3>
+          <p>Party minis loaded with rainbow sprinkles and white chocolate chips. Birthday energy, any day.</p>
+          <div class="price-row"><span class="price">$10</span><span>a cup</span><span class="sub">or $9 with Subscribe &amp; Save</span></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+
+<section id="order" style="padding-top:10px">
+  <div class="wrap">
+    <div class="buybox">
+      <h2>Pick your flavors</h2>
+      <div class="pick-row">
+        <div class="pick"><img src="bowl-choc.jpg" alt="Chocolate Chip minis"><span>Chocolate Chip</span></div>
+        <div class="pick"><img src="bowl-oreo.jpg" alt="Foreo minis"><span>Foreo</span></div>
+        <div class="pick"><img src="bowl-cinni.jpg" alt="Cinni-Mini cookies"><span>Cinni-Mini</span></div>
+        <div class="pick"><img src="bowl-bday.jpg" alt="Birthday Cake minis"><span>Birthday Cake</span></div>
+      </div>
+      <div class="plan-row">
+        <div class="plan">
+          <div class="p-name">One-Time</div>
+          <div class="p-price">$10</div>
+          <div class="p-note">Per cup of minis, or Buy 3, Get 1 Free</div>
+        </div>
+        <div class="plan save">
+          <div class="p-name">Subscribe &amp; Save</div>
+          <div class="p-price">$9</div>
+          <div class="p-note">Save 10%, delivered monthly</div>
+        </div>
+      </div>
+      <div class="center"><a class="btn" href="order.html" style="font-size:18px;padding:17px 44px">Start Your Order</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="more">
+  <div class="wrap">
+    <h2>Every cookie you buy gives one to <em>someone else</em>.</h2>
+    <p>The tests, the one-for-one story, event booking and every question answered, all on the Why Fookies tab.</p>
+    <a class="btn" href="info.html">Why Fookies</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <img class="logo-img" src="logo.png?v=2" alt="Fookies Cookies logo">
+    <p class="tagline">Fook that's a good cookie.</p>
+    <p>Gourmet mini cookies · Buy 3, Get 1 Free · One-for-one, always</p>
+    <div class="foot-tabs">
+      <a href="index.html">The Cookies</a>
+      <a href="info.html">Why Fookies</a>
+      <a href="events.html">Book an Event</a>
+    </div>
+    <p style="color:#B98FC9">Preview mockup. The live store runs on fookiescookies.com.</p>
+  </div>
+</footer>
+<a class="btn float-order" id="floatOrder" href="order.html">Order Now</a>
+
+
+
+<script>
+  (function(){
+    var flavors = ['bowl-choc.jpg','bowl-bday.jpg','bowl-cinni.jpg','bowl-oreo.jpg'];
+    for (var p = 0; p < flavors.length; p++){ var pre = new Image(); pre.src = flavors[p]; }
+    var last = 0;
+    function rain(){
+      var now = Date.now();
+      if (now - last < 600) return;
+      last = now;
+      if (document.querySelectorAll('.rain-cookie').length > 40) return;
+      for (var i = 0; i < 14; i++){
+        var img = document.createElement('img');
+        img.src = flavors[Math.floor(Math.random()*flavors.length)];
+        img.className = 'rain-cookie';
+        img.alt = '';
+        var size = 46 + Math.random()*38;
+        img.style.width = size + 'px';
+        img.style.height = size + 'px';
+        img.style.left = (Math.random()*94) + 'vw';
+        img.style.setProperty('--sway', (Math.random()*90 - 45) + 'px');
+        img.style.animationDuration = (2.4 + Math.random()*1.4) + 's';
+        img.style.animationDelay = (Math.random()*0.35) + 's';
+        img.addEventListener('animationend', function(){ this.remove(); });
+        document.body.appendChild(img);
+      }
+    }
+    window.addEventListener('load', function(){ setTimeout(rain, 900); });
+  })();
+</script>
+
+<script>
+  (function(){
+    var b = document.getElementById('floatOrder');
+    if (!b) return;
+    var buyVisible = false, ticking = false;
+    var buy = document.getElementById('order');
+    function tick(){
+      if (ticking) return; ticking = true;
+      requestAnimationFrame(function(){
+        ticking = false;
+        b.classList.toggle('show', window.scrollY > 300 && !buyVisible);
+      });
+    }
+    if (buy && 'IntersectionObserver' in window) {
+      new IntersectionObserver(function(en){ buyVisible = en[0].isIntersecting; tick(); }, {threshold:.12}).observe(buy);
+    }
+    window.addEventListener('scroll', tick, {passive:true});
+    tick();
+  })();
+</script>
+<script>
+  (function(){
+    var btn = document.getElementById('burgerBtn'), panel = document.getElementById('menuPanel');
+    if (!btn || !panel) return;
+    function close(){ btn.classList.remove('open'); panel.classList.remove('open'); btn.setAttribute('aria-expanded','false'); }
+    btn.addEventListener('click', function(e){
+      e.stopPropagation();
+      var open = panel.classList.toggle('open');
+      btn.classList.toggle('open', open);
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    panel.addEventListener('click', function(e){ if (e.target.closest('a')) close(); });
+    document.addEventListener('click', function(e){ if (!e.target.closest('header')) close(); });
+    document.addEventListener('keydown', function(e){ if (e.key === 'Escape') close(); });
+  })();
+</script>
+</body>
+</html>
