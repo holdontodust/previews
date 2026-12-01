@@ -354,12 +354,12 @@
   <button class="x" id="dealClose" aria-label="Close">&times;</button>
   <form id="dealForm">
     <h3>Get an extra <em>10% off</em> your first order</h3>
-    <p>Drop your email and number and we will send your code.</p>
+    <p>Drop your email and number, join the list, and the 10% comes off your first order automatically.</p>
     <input type="email" name="email" placeholder="Email" required autocomplete="email">
     <input type="tel" name="phone" placeholder="Phone number" required autocomplete="tel">
     <button class="btn" type="submit" style="width:100%">Claim My 10% Off</button>
   </form>
-  <p class="done" id="dealDone" hidden>You're in! Watch your inbox for your 10% off code.</p>
+  <p class="done" id="dealDone" hidden>You're on the list! Your extra 10% off is applied to your first order.</p>
 </div>
 
 
@@ -432,12 +432,28 @@
 <script>
   (function(){
     var card = document.getElementById('dealCard');
+    var form = document.getElementById('dealForm');
+    var done = document.getElementById('dealDone');
+    function applied(){
+      form.hidden = true;
+      done.hidden = false;
+    }
+    var claimed = false;
+    try { claimed = localStorage.getItem('fookiesClaimed10') === '1'; } catch (e) {}
+    if (claimed) applied();
     setTimeout(function(){ card.classList.add('show'); }, 2500);
     document.getElementById('dealClose').addEventListener('click', function(){ card.classList.remove('show'); });
-    document.getElementById('dealForm').addEventListener('submit', function(e){
+    form.addEventListener('submit', function(e){
       e.preventDefault();
-      document.getElementById('dealForm').hidden = true;
-      document.getElementById('dealDone').hidden = false;
+      var email = form.querySelector('input[name="email"]').value.trim();
+      var phone = form.querySelector('input[name="phone"]').value.trim();
+      try {
+        var list = JSON.parse(localStorage.getItem('fookiesList') || '[]');
+        list.push({ email: email, phone: phone });
+        localStorage.setItem('fookiesList', JSON.stringify(list));
+        localStorage.setItem('fookiesClaimed10', '1');
+      } catch (err) {}
+      applied();
     });
   })();
 </script>
